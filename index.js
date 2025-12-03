@@ -26,9 +26,10 @@ class Heroi {
 let heroiMago = new Heroi("Gabriel", 100, "mago");
 let heroiGuerreiro = new Heroi("Erik", 100, "guerreiro");
 let heroiNinja = new Heroi("Magrelos", 100, "ninja");
-let heroiMonge = new Heroi("Lee Sin", 30, "monge");
+let heroiMonge = new Heroi("Braham", 30, "monge");
 
 heroiMago.atacar();
 heroiGuerreiro.atacar();
 heroiNinja.atacar();
 heroiMonge.atacar();
+
